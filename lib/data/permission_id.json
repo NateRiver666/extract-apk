@@ -1,0 +1,290 @@
+{
+    "permissions": [
+        {
+            "name": "ACCESS_COARSE_LOCATION",
+            "description": "Memungkinkan aplikasi mengakses lokasi perangkat secara kasar (akurasi rendah).",
+            "misuse": "Melacak lokasi pengguna tanpa sepengetahuan mereka, menjual data lokasi pengguna."
+        },
+        {
+            "name": "ACCESS_FINE_LOCATION",
+            "description": "Memungkinkan aplikasi mengakses lokasi perangkat secara presisi (akurasi tinggi).",
+            "misuse": "Melacak pergerakan pengguna secara real-time, menargetkan pengguna dengan iklan berdasarkan lokasi."
+        },
+        {
+            "name": "ACCESS_BACKGROUND_LOCATION",
+            "description": "Memungkinkan aplikasi mengakses lokasi perangkat di latar belakang.",
+            "misuse": "Melacak lokasi pengguna tanpa sepengetahuan mereka, bahkan saat aplikasi tidak digunakan."
+        },
+        {
+            "name": "READ_EXTERNAL_STORAGE",
+            "description": "Memungkinkan aplikasi membaca file dari penyimpanan eksternal perangkat.",
+            "misuse": "Mencuri data pribadi pengguna, seperti foto, video, dan dokumen."
+        },
+        {
+            "name": "WRITE_EXTERNAL_STORAGE",
+            "description": "Memungkinkan aplikasi menulis file ke penyimpanan eksternal perangkat.",
+            "misuse": "Menyebarkan malware ke perangkat pengguna, memodifikasi file pengguna tanpa izin."
+        },
+        {
+            "name": "READ_CONTACTS",
+            "description": "Memungkinkan aplikasi membaca daftar kontak pengguna.",
+            "misuse": "Menjual data kontak pengguna, mengirim spam ke kontak pengguna."
+        },
+        {
+            "name": "WRITE_CONTACTS",
+            "description": "Memungkinkan aplikasi menambahkan, mengubah, dan menghapus kontak pengguna.",
+            "misuse": "Memalsukan identitas pengguna, menyebarkan spam ke kontak pengguna."
+        },
+        {
+            "name": "READ_PHONE_STATE",
+            "description": "Memungkinkan aplikasi mengakses informasi tentang perangkat, seperti IMEI dan nomor telepon.",
+            "misuse": "Melacak identitas perangkat pengguna, mencuri informasi pribadi pengguna."
+        },
+        {
+            "name": "RECORD_AUDIO",
+            "description": "Memungkinkan aplikasi merekam audio dari perangkat.",
+            "misuse": "Merekam percakapan pengguna tanpa sepengetahuan mereka, menjual data audio pengguna."
+        },
+        {
+            "name": "CAMERA",
+            "description": "Memungkinkan aplikasi menggunakan kamera perangkat.",
+            "misuse": "Memotret atau merekam video pengguna tanpa sepengetahuan mereka, menyebarkan konten privasi."
+        },
+        {
+            "name": "SEND_SMS",
+            "description": "Memungkinkan aplikasi mengirim pesan SMS.",
+            "misuse": "Mengirim spam SMS ke pengguna, menipu pengguna dengan penipuan SMS."
+        },
+        {
+            "name": "READ_SMS",
+            "description": "Memungkinkan aplikasi membaca pesan SMS.",
+            "misuse": "Mencuri informasi pribadi dari pesan SMS pengguna, melacak aktivitas pengguna."
+        },
+        {
+            "name": "RECEIVE_SMS",
+            "description": "Memungkinkan aplikasi menerima pesan SMS.",
+            "misuse": "Membaca kode verifikasi dari pesan SMS, mengakses informasi pribadi pengguna."
+        },
+        {
+            "name": "READ_PHONE_NUMBERS",
+            "description": "Memungkinkan aplikasi membaca nomor telepon yang disimpan di perangkat.",
+            "misuse": "Mencuri nomor telepon pengguna, menjual data kontak pengguna."
+        },
+        {
+            "name": "ANSWER_PHONE_CALLS",
+            "description": "Memungkinkan aplikasi menjawab panggilan telepon yang masuk.",
+            "misuse": "Mendengarkan percakapan pengguna tanpa sepengetahuan mereka, merekam panggilan telepon."
+        },
+        {
+            "name": "READ_CELL_BROADCASTS",
+            "description": "Memungkinkan aplikasi membaca siaran seluler yang diterima oleh perangkat.",
+            "misuse": "Mengakses informasi pribadi pengguna, seperti lokasi dan aktivitas."
+        },
+        {
+            "name": "RECEIVE_MMS",
+            "description": "Memungkinkan aplikasi menerima pesan MMS.",
+            "misuse": "Mengakses informasi pribadi pengguna, seperti foto dan video."
+        },
+        {
+            "name": "RECEIVE_WAP_PUSH",
+            "description": "Memungkinkan aplikasi menerima pesan WAP.",
+            "misuse": "Mengakses informasi pribadi pengguna, seperti URL dan lokasi."
+        },
+        {
+            "name": "INTERNET",
+            "description": "Memungkinkan aplikasi terhubung ke internet.",
+            "misuse": "Mencuri data pribadi pengguna, mentransfer data pengguna ke pihak ketiga tanpa izin."
+        },
+        {
+            "name": "ACCESS_NETWORK_STATE",
+            "description": "Memungkinkan aplikasi mengakses informasi tentang jaringan, seperti status koneksi dan jenis jaringan.",
+            "misuse": "Melacak aktivitas online pengguna, memanipulasi koneksi jaringan pengguna."
+        },
+        {
+            "name": "BLUETOOTH",
+            "description": "Memungkinkan aplikasi menggunakan Bluetooth.",
+            "misuse": "Mencuri data dari perangkat Bluetooth lain, mengendalikan perangkat Bluetooth lain tanpa izin."
+        },
+        {
+            "name": "NFC",
+            "description": "Memungkinkan aplikasi menggunakan NFC.",
+            "misuse": "Mencuri data dari kartu NFC, melakukan pembayaran tanpa izin pengguna."
+        },
+        {
+            "name": "BODY_SENSORS",
+            "description": "Memungkinkan aplikasi mengakses data sensor tubuh, seperti detak jantung dan langkah kaki.",
+            "misuse": "Melacak kesehatan pengguna tanpa sepengetahuan mereka, menjual data kesehatan pengguna."
+        },
+        {
+            "name": "CALL_PHONE",
+            "description": "Memungkinkan aplikasi melakukan panggilan telepon.",
+            "misuse": "Melakukan panggilan spam ke pengguna, menipu pengguna dengan penipuan telepon."
+        },
+        {
+            "name": "READ_CALENDAR",
+            "description": "Memungkinkan aplikasi membaca acara dari kalender pengguna.",
+            "misuse": "Melacak jadwal dan aktivitas pengguna, menjual data kalender pengguna."
+        },
+        {
+            "name": "WRITE_CALENDAR",
+            "description": "Memungkinkan aplikasi menambahkan, mengubah, dan menghapus acara dari kalender pengguna.",
+            "misuse": "Menjadwalkan acara palsu di kalender pengguna, mengganggu produktivitas pengguna."
+        },
+        {
+            "name": "READ_CALL_LOG",
+            "description": "Memungkinkan aplikasi membaca riwayat panggilan pengguna.",
+            "misuse": "Melacak aktivitas telepon pengguna, menjual data riwayat panggilan pengguna."
+        },
+        {
+            "name": "USE_SIP",
+            "description": "Memungkinkan aplikasi menggunakan VoIP (Voice over IP).",
+            "misuse": "Melakukan panggilan VoIP tanpa izin pengguna, membebankan biaya kepada pengguna."
+        },
+        {
+            "name": "SYSTEM_ALERT_WINDOW",
+            "description": "Memungkinkan aplikasi menampilkan overlay di atas aplikasi lain.",
+            "misuse": "Menampilkan iklan yang mengganggu atau berbahaya, meniru aplikasi lain untuk menipu pengguna."
+        },
+        {
+            "name": "VIBRATE",
+            "description": "Memungkinkan aplikasi menggetarkan perangkat.",
+            "misuse": "Mengganggu pengguna dengan getaran yang tidak diinginkan, menguras baterai perangkat."
+        },
+        {
+            "name":"WAKE_LOCK",
+            "description":"Memungkinkan aplikasi untuk mencegah perangkat tidur.",
+            "misuse":"Menjalankan layanan berbahaya di latar belakang, menguras baterai perangkat."
+        },
+        {
+            "name":"RECEIVE_BOOT_COMPLETED",
+            "description":"Memungkinkan aplikasi menerima pemberitahuan bahwa sistem telah selesai booting.",
+            "misuse":"Menjalankan layanan berbahaya di latar belakang, tanpa sepengetahuan pengguna."
+        },
+        {
+            "name":"FOREGROUND_SERVICE",
+            "description":"Memungkinkan aplikasi untuk menjalankan layanan sebagai proses depan.",
+            "misuse":"Mengganggu pengguna dengan notifikasi yang tidak diinginkan, menguras baterai perangkat."
+            
+        },
+        {
+            "name":"BLUETOOTH_ADMIN",
+            "description":"Memungkinkan aplikasi menulis pengaturan Bluetooth.",
+            "misuse":"Mengendalikan perangkat Bluetooth lain tanpa izin, mengganggu koneksi Bluetooth pengguna."
+        },
+        {
+            "name":"BLUETOOTH_SCAN",
+            "description":"Memungkinkan aplikasi memulai pemindaian Bluetooth.",
+            "misuse":"Melacak perangkat Bluetooth pengguna, mengganggu koneksi Bluetooth pengguna."
+        },
+        {
+            "name":"BLUETOOTH_CONNECT",
+            "description":"Memungkinkan aplikasi terhubung ke perangkat Bluetooth yang sudah dipasangkan.",
+            "misuse":"Mengendalikan perangkat Bluetooth lain tanpa izin, mengganggu koneksi Bluetooth pengguna."
+        },
+        {
+            "name":"CHANGE_WIFI_STATE",
+            "description":"Memungkinkan aplikasi mengubah koneksi Wi-Fi.",
+            "misuse":"Memutuskan koneksi Wi-Fi pengguna, melacak aktivitas Wi-Fi pengguna."
+        },
+        {
+            "name":"ACCESS_WIFI_STATE",
+            "description":"Memungkinkan aplikasi mengakses informasi tentang jaringan Wi-Fi.",
+            "misuse":"Melacak aktivitas Wi-Fi pengguna, memanipulasi koneksi Wi-Fi pengguna."
+        },
+        {
+            "name":"CHANGE_NETWORK_STATE",
+            "description":"Memungkinkan aplikasi mengubah koneksi jaringan.",
+            "misuse":"Memutuskan koneksi jaringan pengguna, melacak aktivitas jaringan pengguna."
+        },
+        {
+            "name":"CHANGE_WIFI_MULTICAST_STATE",
+            "description":"Memungkinkan aplikasi mengubah status multicast Wi-Fi.",
+            "misuse":"Mengganggu koneksi Wi-Fi pengguna, memanipulasi koneksi Wi-Fi pengguna."
+        },
+        {
+            "name":"READ_SYNC_SETTINGS",
+            "description":"Memungkinkan aplikasi membaca pengaturan sinkronisasi.",
+            "misuse": "Memnugkinkan aplikasi membaca pengaturan sinkronisasi."
+        },
+        {
+            "name":"WRITE_SYNC_SETTINGS",
+            "description":"Memungkinkan aplikasi menulis pengaturan sinkronisasi.",
+            "misuse":"Menonaktifkan sinkronisasi pengguna, memanipulasi pengaturan sinkronisasi pengguna."
+        },
+        {
+            "name":"READ_SYNC_STATS",
+            "description":"Memungkinkan aplikasi membaca statistik sinkronisasi.",
+            "misuse":"Mengakses data sinkronisasi pengguna, melacak aktivitas sinkronisasi pengguna."
+        },
+        {
+            "name":"WRITE_SETTINGS",
+            "description":"Memungkinkan aplikasi menulis pengaturan sistem.",
+            "misuse":"Mengubah pengaturan sistem pengguna, memanipulasi pengaturan sistem pengguna."
+        },
+        {
+            "name":"REQUEST_INSTALL_PACKAGES",
+            "description":"Memungkinkan aplikasi meminta pengguna untuk menginstal paket.",
+            "misuse":"Menginstal aplikasi berbahaya tanpa izin pengguna, memasang malware ke perangkat pengguna."
+        },
+        {
+            "name":"INSTALL_SHORTCUT",
+            "description":"Memungkinkan aplikasi menginstal shortcut di Launcher.",
+            "misuse":"Menginstal shortcut tanpa izin pengguna, mengganggu pengalaman pengguna."
+        },
+        {
+            "name":"UNINSTALL_SHORTCUT",
+            "description":"Memungkinkan aplikasi menghapus shortcut dari Launcher.",
+            "misuse":"Menghapus shortcut tanpa izin pengguna, mengganggu pengalaman pengguna."
+        },
+        {
+            "name":"READ_GSERVICES",
+            "description":"Memungkinkan aplikasi membaca pengaturan layanan Google.",
+            "misuse":"Mengakses data pribadi pengguna, melacak aktivitas pengguna."
+        },
+        {
+            "name":"ACCESS_NOTIFICATION_POLICY",
+            "description":"Memungkinkan aplikasi mengakses kebijakan pemberitahuan.",
+            "misuse":"Membaca pemberitahuan pengguna, mengganggu pengalaman pengguna."
+        },
+        {
+            "name":"BIND_ACCESSIBILITY_SERVICE",
+            "description":"Memungkinkan aplikasi mengikat ke layanan aksesibilitas.",
+            "misuse":"Mengakses data pribadi pengguna, melacak aktivitas pengguna."
+        },
+        {
+            "name":"BIND_DEVICE_ADMIN",
+            "description":"Memungkinkan aplikasi mengikat ke administrator perangkat.",
+            "misuse":"Mengendalikan perangkat pengguna tanpa izin, membatasi akses pengguna."
+        },
+        {
+            "name":"BIND_DREAM_SERVICE",
+            "description":"Memungkinkan aplikasi mengikat ke layanan layar mimpi.",
+            "misuse":"Mengakses data pribadi pengguna, melacak aktivitas pengguna."
+        },
+        {
+            "name":"BIND_INPUT_METHOD",
+            "description":"Memungkinkan aplikasi mengikat ke metode masukan.",
+            "misuse":"Merekam masukan pengguna tanpa izin, mencuri data pribadi pengguna."
+        },
+        {
+            "name":"BIND_NFC_SERVICE",
+            "description":"Memungkinkan aplikasi mengikat ke layanan NFC.",
+            "misuse":"Mengakses data pribadi pengguna, melacak aktivitas pengguna."
+        },
+        {
+            "name":"BIND_NOTIFICATION_LISTENER_SERVICE",
+            "description":"Memungkinkan aplikasi mengikat ke layanan pemberitahuan.",
+            "misuse":"Membaca pemberitahuan pengguna, mengakses data pribadi pengguna."
+        },
+        {
+            "name":"BIND_PRINT_SERVICE",
+            "description":"Memungkinkan aplikasi mengikat ke layanan pencetakan.",
+            "misuse":"Mencetak data pribadi pengguna tanpa izin, mengakses data pribadi pengguna."
+        },
+        {
+            "name":"BIND_QUICK_SETTINGS_TILE",
+            "description":"Memungkinkan aplikasi mengikat ke ubin pengaturan cepat.",
+            "misuse":"Mengakses data pribadi pengguna, melacak aktivitas pengguna."
+        }
+    ]
+}
